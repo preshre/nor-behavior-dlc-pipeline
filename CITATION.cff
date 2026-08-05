@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "NOR-DLC-Pipeline: automated DeepLabCut-based analysis of the novel object recognition assay"
+authors:
+  - family-names: Sharma
+    given-names: Dhananjay
+  # TODO(you): add co-authors / PI as appropriate
+  - family-names: Shrestha
+    given-names: Prerana
+version: "1.0.0"
+date-released: "2026-08-05"   
+# TODO(you): after archiving the tagged release on Zenodo, paste the DOI here
+# doi: "10.5281/zenodo.XXXXXXX"
+url: "https://github.com/preshre/nor-behavior-dlc-pipeline"
+license: MIT   

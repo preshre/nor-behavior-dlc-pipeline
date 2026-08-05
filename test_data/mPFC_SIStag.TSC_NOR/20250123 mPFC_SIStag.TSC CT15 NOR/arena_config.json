@@ -1,0 +1,10 @@
+{
+  "_comment": "Arena coordinates for this cohort - manually selected",
+  "_created": "By clicking 4 corners interactively",
+  "arena_bounds": {
+    "x_min": 495,
+    "x_max": 1296,
+    "y_min": 250,
+    "y_max": 849
+  }
+}

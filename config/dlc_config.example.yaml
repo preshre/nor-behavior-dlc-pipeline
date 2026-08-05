@@ -1,0 +1,89 @@
+# Project definitions (do not edit)
+Task: Deeplabcut_2
+scorer: <YOUR_NAME>
+date: Dec5
+multianimalproject: false
+identity:
+
+
+# Project path (change when moving around)
+project_path: <PATH_TO_YOUR_DLC_PROJECT>
+
+
+# Default DeepLabCut engine to use for shuffle creation (either pytorch or tensorflow)
+engine: pytorch
+
+
+# Annotation data set configuration (and individual video cropping parameters)
+video_sets:
+  <PATH_TO_YOUR_DLC_PROJECT>/videos/Trial1.mp4:
+    crop: 0, 640, 0, 480
+  <PATH_TO_YOUR_DLC_PROJECT>/videos/Trial3.mp4:
+    crop: 0, 640, 0, 480
+  <PATH_TO_YOUR_DLC_PROJECT>/videos/Trial7.mp4:
+    crop: 0, 640, 0, 480
+  <PATH_TO_YOUR_DLC_PROJECT>/videos/Trial24.mp4:
+    crop: 0, 640, 0, 480
+  <PATH_TO_YOUR_DLC_PROJECT>/videos/Trial18.mp4:
+    crop: 0, 640, 0, 480
+  <PATH_TO_YOUR_DLC_PROJECT>/videos/Trial23.mp4:
+    crop: 0, 640, 0, 480
+  <PATH_TO_YOUR_DLC_PROJECT>/videos/Trial13.mp4:
+    crop: 0, 640, 0, 480
+bodyparts:
+- head
+- middle_part
+
+
+# Fraction of video to start/stop when extracting frames for labeling/refinement
+
+
+# Fraction of video to start/stop when extracting frames for labeling/refinement
+start: 0
+stop: 1
+numframes2pick: 70
+
+
+# Plotting configuration
+skeleton:
+- - head
+  - middle_part
+- - objectA
+  - bodypart3
+skeleton_color: black
+pcutoff: 0.6
+dotsize: 12
+alphavalue: 0.7
+colormap: rainbow
+
+
+# Training,Evaluation and Analysis configuration
+TrainingFraction:
+- 0.8
+iteration: 2
+default_net_type: resnet_50
+default_augmenter: default
+snapshotindex: -1
+detector_snapshotindex: -1
+batch_size: 4
+detector_batch_size: 1
+
+
+# Cropping Parameters (for analysis and outlier frame detection)
+cropping: false
+#if cropping is true for analysis, then set the values here:
+x1: 0
+x2: 640
+y1: 277
+y2: 624
+
+
+# Refinement configuration (parameters from annotation dataset configuration also relevant in this stage)
+corner2move2:
+- 50
+- 50
+move2corner: true
+
+
+# Conversion tables to fine-tune SuperAnimal weights
+SuperAnimalConversionTables:
