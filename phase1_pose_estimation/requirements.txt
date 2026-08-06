@@ -1,0 +1,7 @@
+# Phase 1 (pose estimation) dependencies
+# Also requires a system FFmpeg install and a trained DeepLabCut project.
+#
+# DeepLabCut 3.x uses the PyTorch engine; installing deeplabcut pulls in torch.
+deeplabcut>=3.0.0
+pandas>=1.1.0
+opencv-python>=4.5.0

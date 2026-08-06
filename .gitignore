@@ -1,0 +1,106 @@
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# ============================================
+# Environment / Secrets
+# ============================================
+.env
+.env.*
+!.env.example
+
+# ============================================
+# macOS
+# ============================================
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+
+# ============================================
+# IDE / Editors
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ============================================
+# Logs
+# ============================================
+*.log
+logs/
+
+# ============================================
+# Python build / packaging
+# ============================================
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ============================================
+# Testing / Coverage
+# ============================================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ============================================
+# Jupyter
+# ============================================
+.ipynb_checkpoints/
+
+# ============================================
+# Temporary files
+# ============================================
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# ============================================
+# DeepLabCut / ML generated artifacts
+# ============================================
+*.h5
+*.pickle
+*.pkl
+
+# Model checkpoints / weights
+*.pt
+*.pth
+*.ckpt
+
+# ============================================
+# Large raw video formats
+# ============================================
+*.avi
+*.mov
+*.mkv
+*.m4v
+
+# NOTE:
+# MP4 is intentionally NOT ignored because this repository
+# may contain small example/test videos.
+# Avoid committing large MP4 files (>~50-100 MB).
+
+# ============================================
+# Generated analysis output
+# ============================================
+output/
+outputs/
+results/
+generated_output/

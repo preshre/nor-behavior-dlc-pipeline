@@ -1,0 +1,6 @@
+# Phase 2 (behavioral analysis) dependencies — no GPU required.
+opencv-python>=4.5.0
+numpy>=1.19.0
+pandas>=1.1.0
+matplotlib>=3.3.0
+openpyxl>=3.0.0
